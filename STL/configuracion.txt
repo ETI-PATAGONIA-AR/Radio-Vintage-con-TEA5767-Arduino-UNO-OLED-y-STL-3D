@@ -1,0 +1,9 @@
+Material: PETG
+Config CURA:
+subir el ancho de líneas a 0.48 o 0.5mm
+relleno giroide al 10/15%
+subir la altura de la capa a 0.24/0.28mm
+Usar soporte árbol al 5/10%
+Ajustar el "modo de peinado" (combing mode) en "Not in skin"(no en el exterior) o within infill (dentro del relleno)
+
+prof.martintorres@educ.ar - ETI Patagonia
